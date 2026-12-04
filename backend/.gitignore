@@ -1,24 +1,38 @@
-# --- Secrets ---
-api_keys.xlsx
-.env
 
-# --- Data: scraped pages and pipeline output (not redistributable, regenerable) ---
+# ==============================
+# Secrets and credentials
+# ==============================
+.env
+.env.*
+!.env.example
+api_keys.xlsx
+
+# ==============================
+# Scraped data and generated output
+# ==============================
 data/
 downloaded_docs/
 jobs/
 
-# --- Python ---
+# ==============================
+# Python
+# ==============================
 __pycache__/
-*.pyc
+*.py[cod]
 *.egg-info/
 venv/
 .venv/
 env/
 
-# --- IDE ---
+# ==============================
+# IDE
+# ==============================
 .vscode/
 .idea/
 
-# --- OS ---
+# ==============================
+# OS
+# ==============================
 .DS_Store
 Thumbs.db
+

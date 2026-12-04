@@ -41,7 +41,7 @@ Before continuing, make sure Docker Desktop is open and running.
 
 ```powershell
 git clone <your-repo-url>
-cd rumesh-research
+cd TripAdvisor-Review-Analysis-and-Authenticity-Detection-System
 ```
 
 If you already have the repository, open PowerShell in the repository root.

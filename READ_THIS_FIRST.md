@@ -1,5 +1,5 @@
 
-# Rumesh Research
+# TripAdvisor-Review-Analysis-and-Authenticity-Detection-System
 
 This repository is a live hotel-review analysis application. A user pastes a
 TripAdvisor hotel URL into the frontend, the backend starts an analysis job,

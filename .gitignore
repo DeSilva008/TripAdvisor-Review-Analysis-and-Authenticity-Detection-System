@@ -1,14 +1,37 @@
-.run/
-*.log
-__pycache__/
-*.pyc
-=
-exporting
-naming
-unpacking
 
-# Large trained model weights
+# ==============================
+# Python / General
+# ==============================
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Large ML model weights
+# ==============================
 *.safetensors
 *.bin
 *.pt
 *.pth
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Temporary files
+# ==============================
+.run/
