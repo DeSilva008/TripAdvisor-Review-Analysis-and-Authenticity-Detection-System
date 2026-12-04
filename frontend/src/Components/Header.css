@@ -1,0 +1,108 @@
+.header-banner {
+  position: relative;
+  width: 100%;
+  padding: 1.25rem 0.75rem 0.5rem 0.75rem;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.header-banner__back-button {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.header-banner__back-button:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateX(-3px);
+}
+
+.back-arrow {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.header-banner__back-button:hover .back-arrow {
+  transform: translateX(-3px);
+}
+
+.header-banner__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 1.75rem;
+}
+
+.header-banner__title {
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.35rem;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6),
+               0 0 40px rgba(255, 255, 255, 0.1);
+  line-height: 1.15;
+  word-break: break-word;
+}
+
+.header-banner__subtitle {
+  color: #EE9B00;
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-style: italic;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.5),
+               0 0 30px rgba(238, 155, 0, 0.3);
+  letter-spacing: 0.01em;
+  word-break: break-word;
+}
+
+@media (min-width: 640px) {
+  .header-banner {
+    padding: 1.5rem 1rem 0.5rem 1rem;
+  }
+  .header-banner__back-button {
+    top: 1rem;
+    left: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+  .header-banner__content {
+    padding-top: 0;
+  }
+  .header-banner__title {
+    font-size: 2.4rem;
+    margin-bottom: 0.5rem;
+  }
+  .header-banner__subtitle {
+    font-size: 1.8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header-banner {
+    padding: 2rem 1rem 0.5rem 1rem;
+  }
+  .header-banner__title {
+    font-size: 3.2rem;
+  }
+  .header-banner__subtitle {
+    font-size: 2.4rem;
+  }
+}

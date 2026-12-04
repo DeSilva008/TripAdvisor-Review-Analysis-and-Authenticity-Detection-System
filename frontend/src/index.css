@@ -1,0 +1,17 @@
+@import "tailwindcss";
+/* src/index.css */
+:root {
+  --background: 30 20% 96%;
+  --foreground: 220 30% 15%;
+  --primary: #0D3B66;
+  --button: #0A9396;
+  --accent: #EE9B00;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: hsl(var(--foreground));
+  overflow-x: hidden;
+}

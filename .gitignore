@@ -1,0 +1,14 @@
+.run/
+*.log
+__pycache__/
+*.pyc
+=
+exporting
+naming
+unpacking
+
+# Large trained model weights
+*.safetensors
+*.bin
+*.pt
+*.pth

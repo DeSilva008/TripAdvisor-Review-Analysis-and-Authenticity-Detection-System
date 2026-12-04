@@ -1,0 +1,10 @@
+fastapi
+openpyxl
+pandas
+psycopg2-binary
+python-dotenv
+requests
+scikit-learn
+torch
+transformers
+uvicorn
